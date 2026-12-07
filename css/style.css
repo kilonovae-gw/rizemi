@@ -494,38 +494,39 @@ body.r6-sp {
 
 /* 右下の追従申し込みボタン（r7_sp.htmlで使用） */
 .floating-apply-btn {
-    position: fixed;
-    bottom: 25px;
-    right: 25px;
-    background-color: #8C1C28;
-    color: #fff;
-    padding: 12px 20px;
-    border-radius: 50px;
-    font-weight: bold;
-    font-size: 0.95rem;
-    text-decoration: none;
-    box-shadow: 0 4px 15px rgba(140, 28, 40, 0.4);
-    z-index: 1000;
-    transition: transform 0.2s, background-color 0.2s, box-shadow 0.2s;
-    text-align: center;
-    line-height: 1.4;
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background-color: #8C1C28;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 50px;
+  font-weight: bold;
+  font-size: 0.95rem;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(140, 28, 40, 0.4);
+  z-index: 1000;
+  transition: transform 0.2s, background-color 0.2s, box-shadow 0.2s;
+  text-align: center;
+  line-height: 1.4;
 }
+
 .floating-apply-btn:hover {
-    transform: scale(1.05);
-    background-color: #6E151E;
-    color: #fff;
-    box-shadow: 0 6px 20px rgba(140, 28, 40, 0.6);
+  transform: scale(1.05);
+  background-color: #6E151E;
+  color: #fff;
+  box-shadow: 0 6px 16px rgba(140, 28, 40, 0.55);
 }
 
 @media screen and (min-width: 768px) {
-    .floating-apply-btn {
-        bottom: 40px;
-        right: 40px;
-        padding: 18px 40px;
-        font-size: 1.3rem; 
-        line-height: 1.5;
-        box-shadow: 0 6px 20px rgba(140, 28, 40, 0.5); 
-    }
+  .floating-apply-btn {
+    bottom: 28px;
+    right: 28px;
+    padding: 13px 28px;
+    font-size: 1.05rem;
+    line-height: 1.45;
+    box-shadow: 0 5px 15px rgba(140, 28, 40, 0.45);
+  }
 }
 
 /* 特設フッター */
