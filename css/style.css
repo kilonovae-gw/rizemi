@@ -452,7 +452,8 @@ body.r6-sp {
     color: #8C1C28;
 }
 
-/* 上に戻るボタン */
+
+/* 上に戻るボタン 
 .pagetop {
     height: 50px;
     width: 50px;
@@ -474,6 +475,7 @@ body.r6-sp {
     border-right: 3px solid #cecece;
     transform: translateY(20%) rotate(-45deg);
 }
+*/
 
 /* 古い参加申し込みボタン */
 .join {
